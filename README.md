@@ -7,6 +7,19 @@
 > answers "how do I use this correctly?" — not "how does this work internally?"
 > (architecture docs) and not "what does this project do?" (README).
 
+## In this repo
+
+| File | Use it for |
+|---|---|
+| **README.md** (this file) | The specification — the authority on every rule |
+| [TEMPLATE.md](TEMPLATE.md) | Copy this to start a new AGENTIC_USE.md |
+| [AGENTIC_USE.md](AGENTIC_USE.md) | This repo's own guide, in the format — read it if you are authoring one |
+| [examples/](examples/) | Four worked examples, three of them real files in production |
+
+Authoring one right now? Read [AGENTIC_USE.md](AGENTIC_USE.md) and copy
+[TEMPLATE.md](TEMPLATE.md); come back here when you need to settle what a
+section should contain.
+
 ---
 
 ## 1. What the format is for
@@ -215,9 +228,11 @@ pseudocode. Elide with a commented placeholder that makes the omission obvious
 **Show the error.** Wherever behaviour is enforced, quote the message the
 developer will actually see.
 
-**Length.** Level 0: 300–600 lines. Level 1: 150–350. Level 2: 80–150. Past the
-ceiling, split. The budget exists because the file competes for context with
-the code the agent is actually writing.
+**Length.** Ceilings, not quotas — level 0: ~600 lines, level 1: ~350, level 2:
+~150. Substantial units tend to land at roughly half the ceiling; small ones
+are legitimately much shorter, and a leaf file at 90 lines is finished, not
+thin. Past the ceiling, split. The budget exists because the file competes for
+context with the code the agent is actually writing — never pad toward it.
 
 **Do not include:** rationale/history, roadmaps, changelogs, benchmarks,
 contribution instructions, internal implementation detail a caller cannot
@@ -276,7 +291,9 @@ generate against an API that no longer exists.
 
 ## 7. Adoption checklist
 
-For a new repository:
+Start from [TEMPLATE.md](TEMPLATE.md) — copy it to the unit's root as
+`AGENTIC_USE.md`, replace the `<PLACEHOLDER>` markers, and delete the guidance
+comments as you go. Then, for a new repository:
 
 1. Write the level-0 file first. Thesis sentence, including the "does NOT" half.
 2. Draft Mental model and Source map. If the source map will not fit one
