@@ -264,7 +264,7 @@ Two rules specific to this variant:
 2. **State the output contract up front** — emit only valid `<lang>`, nothing
    else; every output must parse.
 
-`margaid/AGENTIC_USE.md` is the reference implementation of this variant.
+`diargam/AGENTIC_USE.md` is the reference implementation of this variant.
 
 ---
 
